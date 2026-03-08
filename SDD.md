@@ -9,6 +9,13 @@ sudo npm install -g @google/gemini-cli@latest
 uv tool install specify-cli --from git+https://github.com/github/spec-kit.git
 specify init --here
 ```
+
+* CC-SDDのインストール
+
+```
+npx cc-sdd@latest
+```
+
 * GEMINIの設定
 
 GEMEINI.mdは以下の通り
